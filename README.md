@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👋 Assalam-o-Alaikum! I'm Sadaqat Ali (`Sadaqat-Tech`)
 
-<!--
-**sadaqatali-tech/sadaqatali-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile! I am a web creator and tech enthusiast from Pakistan. I love building practical, user-friendly online tools and e-commerce platforms on Blogger to solve everyday problems without requiring complex software installations.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌐 My Live Websites & Web Tools
+
+* 🛍️ **[AL Buraaq Bazzar](https://alburaaqbazzar.blogspot.com/)** — An online fashion, fragrance, and beauty store offering Cash on Delivery (COD) across Pakistan.
+* ✍️ **[Online Urdu Editor | Solution](https://urduwriteeditor.blogspot.com/)** — A free browser-based InPage alternative to type Urdu (Phonetic & InPage keyboards), create tables, and export to PDF or Word.
+* 📄 **[Quick Resume | CV](https://quickresumecv.blogspot.com/)** — A free ATS-friendly and Europass-style resume, CV, and cover letter builder with instant PDF and Word downloads.
+
+---
+
+### 🛠️ Tech & Skills
+* **Web Development:** HTML5, CSS3, JavaScript, Blogger XML Templates
+* **Tools & Automation:** Python Scripting, UI/UX for Web Tools
+
+---
+
+### 📫 Connect With Me
+* 📧 **Email:** sadaqat3548@gmail.com
